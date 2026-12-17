@@ -1,0 +1,91 @@
+{
+    "poems": [
+        {
+            "author": "Mara Vell",
+            "lines": 18,
+            "themes": [
+                "sea",
+                "night",
+                "memory"
+            ],
+            "title": "Harbor at First Light",
+            "year": 1894
+        },
+        {
+            "author": "Ines Prado",
+            "lines": 32,
+            "themes": [
+                "city",
+                "memory",
+                "exile"
+            ],
+            "title": "The Cartographer's Daughter",
+            "year": 1912
+        },
+        {
+            "author": "Tomas Rey",
+            "lines": 14,
+            "themes": [
+                "nature",
+                "childhood"
+            ],
+            "title": "Winter Apiary",
+            "year": 1968
+        },
+        {
+            "author": "Rui Canto",
+            "lines": 16,
+            "themes": [
+                "city",
+                "faith",
+                "night"
+            ],
+            "title": "Neon Psalm",
+            "year": 2008
+        },
+        {
+            "author": "Lina Mar",
+            "lines": 44,
+            "themes": [
+                "sea",
+                "nature"
+            ],
+            "title": "Salt and Cedar",
+            "year": 1789
+        },
+        {
+            "author": "Alba Norte",
+            "lines": 24,
+            "themes": [
+                "love",
+                "war",
+                "memory"
+            ],
+            "title": "Letters Never Sent",
+            "year": 1935
+        },
+        {
+            "author": "Caio Serra",
+            "lines": 20,
+            "themes": [
+                "childhood",
+                "nature",
+                "love"
+            ],
+            "title": "Mango Season",
+            "year": 1984
+        },
+        {
+            "author": "Oren Vale",
+            "lines": 12,
+            "themes": [
+                "faith",
+                "nature",
+                "childhood"
+            ],
+            "title": "A Field of Bells",
+            "year": 1820
+        }
+    ],
+    "target": 5
+}
